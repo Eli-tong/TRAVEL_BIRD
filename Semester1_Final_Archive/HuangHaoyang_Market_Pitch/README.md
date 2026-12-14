@@ -1,5 +1,7 @@
 # Travel Bird · 黄皓洋个人归档
 
+**2026-12-13 追加**　[W3 校园渠道调研与三情景复算](W3_Update_2026-12-13/README.md) · [工作簿 v3](W3_Update_2026-12-13/W3_Market_Analysis_v3.xlsx) · [创新主张边界](W3_Update_2026-12-13/Rule_Breaking.md)。以下为 11 月归档，保留当时的文件与判断。
+
 ENT303TC Group 8 · Market, Innovation & Pitch · 2026-11-29
 
 | 分工 | 交付文件 | 验收状态 |
